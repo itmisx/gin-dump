@@ -179,7 +179,7 @@ func DumpWithOptions(showReq bool, showResp bool, showBody bool, showHeaders boo
 		} else {
 			msg = "normal gin request"
 		}
-		logx.Debug(
+		logx.Info(
 			context.Background(),
 			msg,
 			fields...,
